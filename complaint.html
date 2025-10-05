@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint - PSNA College</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="college-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="PSNA.jpeg" alt="PSNA College Logo" class="college-logo">
+            </div>
+            <div class="college-text">
+                <h1 class="college-name">PSNA COLLEGE OF ENGINEERING & TECHNOLOGY</h1>
+                <p class="college-subtitle">(An Autonomous Institution)</p>
+                <div class="college-details">
+                    <strong>Estd - 1984</strong> | AICTE | Anna University | NBA | NAAC A++
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="back-btn">← Back to Login</a>
+        
+        <div class="complaint-form">
+            <h2 class="form-title">Submit Your Complaint</h2>
+            
+            <form id="complaintForm">
+                <div class="form-group">
+                    <label class="form-label">Complaint Type</label>
+                    <select class="form-select" id="complaintType" required>
+                        <option value="">Select complaint type</option>
+                        <option value="academic">Academic Issues</option>
+                        <option value="infrastructure">Infrastructure Problems</option>
+                        <option value="faculty">Faculty Related</option>
+                        <option value="administration">Administration</option>
+                        <option value="hostel">Hostel Facilities</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Complaint Title</label>
+                    <input type="text" id="complaintTitle" class="form-input" placeholder="Brief title of your complaint" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Detailed Description</label>
+                    <textarea class="form-textarea" id="complaintDescription" placeholder="Please describe your complaint in detail..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Priority Level</label>
+                    <select class="form-select" id="priority" required>
+                        <option value="">Select priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                        <option value="urgent">Urgent</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Anonymous Complaint</label>
+                    <div>
+                        <input type="checkbox" id="anonymous">
+                        <label for="anonymous" style="font-weight: normal; margin-left: 5px;">
+                            Submit anonymously (your identity will be hidden)
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit Complaint</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        PSNA College Complaint Box System © 2023 | Making Campus Life Better
+    </div>
+
+    <script src="complaint.js"></script>
+</body>
+</html>
